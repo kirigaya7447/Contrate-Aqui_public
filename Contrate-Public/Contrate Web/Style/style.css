@@ -1,0 +1,346 @@
+body {
+    text-align: center;
+    background-color: rgba(77, 75, 73, 0.158);
+}
+
+/*Nav começa aqui*/
+#nav {
+    height: 15%;
+    color: white;
+    position: fixed;
+    left: 0%;
+    right: 0%;
+}
+
+li {
+    text-align: center;
+    display: inline;
+    color: white;
+    float: left;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 5px;
+}
+
+#nav li:hover {
+    background-color: rgba(0, 0, 0, 0.329);
+}
+
+#logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 20%;
+}
+
+#imgPerfilNav {
+    width: 50px;
+    height: 65px;
+    border-radius: 25%;
+}
+
+.btnsVisitante button {
+    margin-left: 5px;
+    margin-top: 5px;
+    font-size: medium;
+    display: inline;
+}
+
+.divsNav {
+    width: 45%;
+    margin-left: 200px;
+    padding-top: 10px;
+}
+
+/*Nav termina aqui*/
+
+/*Dropdown de todas as páginas*/
+.dropdownInte {
+    position: relative;
+    display: inline-block;
+}
+
+.dropOptions {
+    display: none;
+    position: absolute;
+    min-width: 200px;
+    background-color: rgb(233, 233, 233);
+}
+
+.dropOptions a {
+    display: block;
+    color: black;
+}
+
+.dropOptions a:hover {
+    background-color: rgba(141, 139, 137, 0.507);
+}
+
+.show {
+    display: block;
+}
+
+/*Fim do dropdown*/
+
+/*Login começa aqui*/
+#login {
+    height: 440px;
+    padding-top: 10px;
+    background-color: rgba(197, 191, 191, 0.959);
+}
+
+/*Login termina aqui*/
+
+/*Cad começa aqui*/
+#cad {
+    height: auto;
+    padding-top: 50px;
+    padding-bottom: 10px;
+    background-color: rgba(0, 0, 0, 0.329);
+}
+
+/*Cad termina aqui*/
+
+/*Perfil começa aqui*/
+#dados {
+    background-color: rgba(0, 0, 0, 0.329);
+    margin-top: 10px;
+    padding-top: 5px;
+    padding-bottom: 30px;
+}
+
+#imgPerfil {
+    border-radius: 70%;
+    width: 170px;
+    height: 200px;
+    transition: border-radius 0.5s;
+}
+
+#imgPerfil:hover {
+    border-radius: 0%;
+}
+
+#lixeira {
+    height: 40px;
+    width: 55px;
+    float: right;
+}
+
+/*Perfil termina aqui*/
+
+/*VerPerfil começa aqui*/
+.estrelaNota {
+    height: 50px;
+    width: 50px;
+}
+
+/*VerPerfil termina aqui*/
+
+/*Posts começa aqui*/
+#perfilPost {
+    background-color: rgba(0, 0, 0, 0.329);
+    height: auto;
+    color: black;
+    position: fixed;
+}
+
+#postPrincipal {
+    margin-top: 5px;
+}
+
+.posts {
+    background-color: rgba(197, 191, 191, 0.959);
+}
+
+.posts img {
+    height: auto;
+    width: 300px;
+}
+
+.postsCorpo {
+    height: 100px;
+    width: 375px;
+}
+
+.fotoPosts {
+    display: inline-block;
+    width: 70px;
+}
+
+.fotoPosts img {
+    border-radius: 30%;
+    height: 75px;
+    width: 60px;
+}
+
+.nomePosts {
+    display: inline-block;
+    width: 300px;
+    text-align: center;
+}
+
+.textoPosts {
+    display: inline-block;
+    height: 800px;
+    width: 400px;
+}
+
+.btnPosts {
+    float: left;
+    margin-left: 15px;
+}
+
+.posts small {
+    float: left;
+    padding-left: 20px;
+    color: rgb(49, 43, 43);
+}
+
+#logoZap {
+    height: 35px;
+    width: 35px;
+    float: right;
+}
+
+/*Posts termina aqui*/
+
+/*Principal de alterar foto*/
+#principalSimples {
+    background-color: rgba(0, 0, 0, 0.329);
+    align-items: center;
+    border-radius: 5%;
+    margin-top: 110px;
+    padding-top: 20px;
+    padding-bottom: 15px;
+}
+
+/*Vagas começa aqui*/
+#vagas {
+    height: auto;
+    margin-top: 120px;
+    background-color: rgba(197, 191, 191, 0.959);
+    padding-bottom: 10px;
+}
+
+table {
+    border: 3px double black;
+    align-items: center;
+    text-align: center;
+}
+
+th {
+    border: 1.5px solid rgb(68, 68, 68);
+}
+
+.descricaoTable {
+    font-size: small;
+}
+
+.requisicaoTable {
+    font-size: small;
+}
+
+#anunciar {
+    background-color: rgba(173, 169, 169, 0.959);
+    margin-top: 150px;
+    padding-top: 15px;
+    padding-bottom: 10px;
+}
+
+#anunciar input {
+    margin-right: 15px;
+}
+
+/*Vagas termina aqui*/
+
+/*Interessados começa aqui*/
+#interessadosVagas {
+    padding-top: 10px;
+    background-color: rgba(173, 169, 169, 0.959);
+}
+
+/*Curriculo começa aqui*/
+/*Esse impressão é para deixar toda a página branca*/
+#bodyImpressao {
+    background-color: rgb(255, 255, 255);
+    font-family: 'Times New Roman', Times, serif;
+}
+
+#fazerCurriculo {
+    padding-bottom: 15px;
+}
+
+#divCurriculo {
+    height: auto;
+    background-color: rgba(173, 169, 169, 0.959);
+}
+
+.negrito {
+    font-weight: bold;
+}
+
+.titulo {
+    float: left;
+}
+
+.texto {
+    float: left;
+    font-size: 18px;
+    text-align: left;
+}
+
+.dadosPessoais {
+    font-size: 18px;
+}
+
+#btnImprimir {
+    float: inline-end;
+    margin-left: 50%;
+    margin-right: 50%;
+}
+
+@media print {
+    hr {
+        background-color: black;
+        height: 5px;
+    }
+}
+
+/*Curriculo termina aqui*/
+
+/*Pesquisa começa aqui*/
+#divPesquisa {
+    margin-top: 130px;
+    padding-top: 30px;
+    background-color: rgba(197, 191, 191, 0.959);
+}
+
+#pesquisa {
+    width: 50%;
+    background-color: rgba(197, 191, 191, 0.959);
+}
+
+.linkPerfil {
+    height: auto;
+    width: 300px;
+    margin-left: 20px;
+    float: left;
+    display: inline-flex;
+}
+
+.fotoLinkPerfil {
+    height: 100px;
+    width: 100px;
+    border-radius: 35%;
+    margin-top: auto;
+    margin-left: 60px;
+    margin-bottom: 30px;
+}
+
+.nomeLinkPerfil {
+    margin-top: auto;
+    margin-left: 5px;
+    margin-bottom: auto;
+
+}
+
+/*Pesquisa termina aqui*/

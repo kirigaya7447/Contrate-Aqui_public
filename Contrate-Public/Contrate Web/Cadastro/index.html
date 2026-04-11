@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <link rel="icon" type="image/x-icon" href="../Style/Images/logoApp.jpg">
+    <title>Cadastro</title>
+    <meta charset="utf-8">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.mask/1.14.15/jquery.mask.min.js"></script>
+    <link rel="stylesheet" type="text/css" href="../Style/style.css">
+    <script src="../Style/javaScript.js"></script>
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav id="nav" class="navbar navbar-expand-lg navbar-expand-md navbar-light bg-dark">
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+                <ul>
+                    <li>
+                        <div class="divsNav"><img id="logo" src="../Style/Images/logoCA.png"></div>
+                    </li>
+                    <li>
+                        <div class="divsNav">
+                            <h4>Contrate Aqui</h4>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="divsNav">
+                            <a class="btnsVisitante" href="../">
+                                <button type="button" class="btn btn-outline-primary">Posts</button>
+                            </a>
+                            <a class="btnsVisitante" href="../Login/">
+                                <button type="button" class="btn btn-outline-primary">Login</button>
+                            </a>
+                            <a class="btnsVisitante" href="../Vagas/">
+                                <button type="button" class="btn btn-outline-primary">Ver vagas</button>
+                            </a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+        <div class="row">
+            <div style="margin-top: 100px;"></div>
+        </div>
+        <div class="row">
+            <h1>Cadastre-se para receber notícias, avisos sobre vagas e tudo mais</h1>
+        </div>
+        <div class="row">
+            <div id="cad" class="offset-lg-4 offset-md-4 col-lg-3 col-md-3 col-sm-12 col-xs-12">
+                <form method="post" action="cadastra2.php">
+                    <input placeholder="Nome:" type="text" name="nome" class="form-control">
+                    <br>
+                    <hr style="height: 4px; background-color: black;">
+                    <br>
+                    <label>Estado em que você mora:</label>
+                    <br>
+                    <select name="estado" onchange="mostraCidade(this.value)">
+                        <option>Selecione:</option>
+                        <option value="1">AC</option>
+                        <option value="2">AL</option>
+                        <option value="3">AM</option>
+                        <option value="4">AP</option>
+                        <option value="5">BA</option>
+                        <option value="6">CE</option>
+                        <option value="7">DF</option>
+                        <option value="8">ES</option>
+                        <option value="9">GO</option>
+                        <option value="10">MA</option>
+                        <option value="11">MG</option>
+                        <option value="12">MS</option>
+                        <option value="13">MT</option>
+                        <option value="14">PA</option>
+                        <option value="15">PB</option>
+                        <option value="16">PE</option>
+                        <option value="17">PI</option>
+                        <option value="18">PR</option>
+                        <option value="19">RJ</option>
+                        <option value="20">RN</option>
+                        <option value="21">RO</option>
+                        <option value="22">RR</option>
+                        <option value="23">RS</option>
+                        <option value="24">SC</option>
+                        <option value="25">SP</option>
+                        <option value="26">SE</option>
+                        <option value="27">TO</option>
+                    </select>
+                    <br>
+                    <br>
+                    <label>Cidades:</label>
+                    <select id="cidades" name="cidade" class="form-control">
+                        <option>Selecione:</option>
+                    </select>
+                    <br>
+                    <input placeholder="Seu bairro:" type="text" name="bairro" class="form-control">
+                    <br>
+                    <br>
+                    <button type="submit" class="btn btn-outline-primary">Próxima página</button>
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+<html>
